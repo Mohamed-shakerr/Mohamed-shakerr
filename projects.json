@@ -1,0 +1,29 @@
+[
+  {
+    "name": "MetroPath",
+    "note": "Cairo Metro routing in Python: BFS and UCS",
+    "year": "2026"
+  },
+  {
+    "name": "EMMS",
+    "repo": "EMMS",
+    "note": "Team project for maintenance requests",
+    "year": "2026"
+  },
+  {
+    "name": "Shaker Hub",
+    "repo": "Shakerhub",
+    "note": "n8n templates for booking and orders",
+    "year": "2026"
+  },
+  {
+    "name": "Smart Parking System",
+    "repo": "Smart-Parking-System",
+    "note": "Team Windows Forms app for parking and fees"
+  },
+  {
+    "name": "NOIR STUDIO",
+    "repo": "clothing-store",
+    "note": "Streetwear storefront with n8n workflows"
+  }
+]

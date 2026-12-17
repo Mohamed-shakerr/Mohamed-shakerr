@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 45" width="210" height="45" role="img" aria-labelledby="heading"><title id="heading">NOIR STUDIO</title><style>:root{--ink:#ff7060;--one:#ff4a38;--rule:#2c1613;}
+@keyframes arrive{from{opacity:0} 45%{opacity:1} to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(5px)} to{opacity:1;transform:translateY(0)}}
+.a{animation:arrive .24s linear both}
+.r{animation:rise .42s cubic-bezier(.15,.7,.25,1) both}
+@media(prefers-reduced-motion:reduce){.a,.r{animation:none!important}}
+</style><rect width="210" height="45" fill="#000"/><text x="16" y="26" fill="var(--ink)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing=".25">NOIR STUDIO</text><path d="M16 33L184 33" stroke="var(--rule)"/><rect x="178" y="14" width="3" height="3" rx="0.65" fill="var(--one)"/><rect x="183" y="14" width="3" height="3" rx="0.65" fill="var(--one)"/><rect x="188" y="14" width="3" height="3" rx="0.65" fill="var(--one)"/><rect x="188" y="19" width="3" height="3" rx="0.65" fill="var(--one)"/><rect x="188" y="24" width="3" height="3" rx="0.65" fill="var(--one)"/><rect x="183" y="19" width="3" height="3" rx="0.65" fill="var(--one)"/></svg>
